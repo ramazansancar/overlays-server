@@ -63,7 +63,7 @@
     "check:all": "pnpm check && pnpm test:e2e"
   },
   "dependencies": {
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
